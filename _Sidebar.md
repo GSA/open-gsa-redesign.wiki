@@ -1,7 +1,7 @@
 ##[Wiki home](https://github.com/GSA/open-gsa-redesign/wiki)
 ##Process
 * [Problem statement](https://github.com/GSA/open-gsa-redesign/wiki/Problem-statement)
-* Project hypotheses
+* [Project hypotheses](https://github.com/GSA/open-gsa-redesign/wiki/Project-hypotheses)
 * User personas
 * Product roadmap
 
