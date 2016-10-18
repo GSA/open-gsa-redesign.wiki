@@ -9,7 +9,7 @@ This website team follows [user-centered development practices](https://en.wikip
 * [Problem statement](https://github.com/GSA/open-gsa-redesign/wiki/Problem-statement)
 * [Project hypotheses](https://github.com/GSA/open-gsa-redesign/wiki/Project-hypotheses)
 * User personas
-* Product roadmap
+* [Product roadmap](https://github.com/GSA/open-gsa-redesign/wiki/Product-roadmap)
 
 
 ##Current status
