@@ -1,14 +1,18 @@
 Template:
 
-We believe that ______________.
+**We believe \<this capability\>**
 
-* 
-* 
-* 
+What functionality we will develop to test our hypothesis? By defining a ‘test’ capability of the product or service that we are attempting to build, we identify the functionality and hypothesis we want to test.
 
-Will result in ______________.
+**Will result in \<this outcome\>**
 
-We will know we have succeeded when _**qualitative**_ and **_quantitative_** outcome. This will improve **_KPI_**.
+What is the expected outcome of our experiment? What is the specific result we expect to achieve by building the ‘test’ capability?
+
+**We will know we have succeeded when \<we see a measurable signal\>**
+
+What signals will indicate that the capability we have built is effective? What key metrics (qualitative or quantitative) we will measure to provide evidence that our experiment has succeeded and give us enough confidence to move to the next stage.
+
+[reference](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
 
 ---
 
