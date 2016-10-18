@@ -15,6 +15,7 @@ What signals will indicate that the capability we have built is effective? What 
 [reference](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
 
 ---
+###Opportunity brief #1
 
 We believe that
 
