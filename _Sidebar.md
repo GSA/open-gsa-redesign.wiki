@@ -7,6 +7,6 @@
 
 ##Development
 * Preview URL
-* How we Git
+* [How we Git](https://github.com/GSA/open-gsa-redesign/wiki/How-we-Git)
 * Content guide
 * Style guide
