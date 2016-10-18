@@ -22,4 +22,4 @@ You can track our overall development and design progress by viewing open [issue
 
 You can add a new [issue](https://github.com/GSA/open-gsa-redesign/issues) to bring a bug or suggestion to the attention of the development team. You can also email the team lead at sara.cope@gsa.gov to submit feedback.
 
-GSA is hosting a hackathon focused on the redesign of open.gsa.gov on Dec. 12th, 2016. We'd love it if you participated!
+GSA is hosting a hackathon focused on the redesign of open.gsa.gov on Dec. 9th, 2016. We'd love it if you participated!
