@@ -6,7 +6,7 @@ This website team follows [user-centered development practices](https://en.wikip
 
 ##Key documents
 
-* Problem statement
+* [Problem statement](https://github.com/GSA/open-gsa-redesign/wiki/Problem-statement)
 * Project hypotheses
 * User personas
 * Product roadmap
