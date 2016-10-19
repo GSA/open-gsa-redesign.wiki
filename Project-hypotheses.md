@@ -14,22 +14,6 @@ What signals will indicate that the capability we have built is effective? What 
 
 [reference](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
 
----
-###Opportunity brief #1
-
-We believe that
-
-* improving documentation and reusability
-* building in the open and using open source technologies
-* making the site user friendly
-* ensuring the site meets the U.S. Web Design Standard
-
-Will result in other agencies using the open.gsa.gov site as a model.
-
-We will know we are right when
-
-* we get questions from other agencies about the specifics of reusing our site or code
-* when we see the influence of our site in other agency development
 
 ---
 
