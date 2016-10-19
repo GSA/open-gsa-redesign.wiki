@@ -32,3 +32,76 @@ We will know we are right when
 * when we see the influence of our site in other agency development
 
 ---
+
+###Opportunity brief #1
+
+We believe that
+
+* improving documentation and reusability
+* building in the open and using open source technologies
+* making the site user friendly
+* ensuring the site meets the U.S. Web Design Standard
+
+Will result in other agencies using the open.gsa.gov site as a model.
+
+We will know we are right when
+
+* we get questions from other agencies about the specifics of reusing our site or code
+* when we see the influence of our site in other agency development
+
+---
+
+###Opportunity brief #2
+
+We believe that
+
+* introducing an Events section to the site
+
+Will result in increased attendance to GSA open data hackathons and related events.
+
+We will know we are right when
+
+* when we see increased attendance at posted events
+
+---
+
+###Opportunity brief #2
+
+We believe that
+
+* introducing a blog section to the site
+
+Will result in increased engagement with the site.
+
+We will know we are right when
+
+* 
+
+---
+
+###Opportunity brief #3
+
+We believe that
+
+* creating a project showcase to highlight case studies and successes with GSA open assets
+
+Will result in increased interested in participation in open technology projects within GSA.
+
+We will know we are right when
+
+* the number of project inquiries from GSA teams increases
+
+---
+
+###Opportunity brief #4
+
+We believe that
+
+* providing guides on open data, apis and open source code
+* migrating all policy and informational documents relating to open technology within GSA to the site
+
+Will result in increased understanding of GSA open technology.
+
+We will know we are right when
+
+* 
