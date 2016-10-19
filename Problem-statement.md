@@ -15,3 +15,13 @@ which is causing these adverse effects:
 
 
 measurable criteria for redesign success:
+
+1. Increased awareness
+ * website traffic volume and referrals increase
+ * our site becomes a model resource for other agencies who publish similar information
+2. Increased conversions
+ * use of GSA open data sets and apis increases
+3. Increased engagement
+ * increase in time spent on website, repeat visits to site, number of pages viewed
+ * decrease in bounce rate
+ * non-specialists can get what they need from our site and not be turned away by complex content
