@@ -49,7 +49,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #2
+###Opportunity brief #3
 
 We believe that
 
@@ -59,11 +59,9 @@ Will result in increased engagement with the site.
 
 We will know we are right when
 
-* 
-
 ---
 
-###Opportunity brief #3
+###Opportunity brief #4
 
 We believe that
 
@@ -77,7 +75,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #4
+###Opportunity brief #5
 
 We believe that
 
