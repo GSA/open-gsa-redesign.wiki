@@ -1,8 +1,8 @@
-The open.gsa.gov website was intended to meet these goals:
+The open.gsa.gov website meets these goals:
 
 * increase transparency and dialogue about GSA open technology
 * highlight availability of GSA open source code and data
-* meet the requirements of the presidential decrees
+* meet the requirements of the presidential mandates
 
 We have observed that the open.gsa.gov website isn’t:
 
