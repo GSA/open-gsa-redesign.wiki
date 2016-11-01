@@ -87,3 +87,19 @@ Will result in increased understanding of GSA open technology.
 We will know we are right when
 
 * 
+
+---
+
+###Opportunity brief #6
+
+We believe that
+
+* standardizing the documentation provided for GSA APIs
+* using an automated method of demonstrating API calls
+
+Will result in increased engagement with GSA APIs.
+
+We will know we are right when
+
+* analytics shows a greater number of page views of documentation
+* feedback increases through issues and comments
