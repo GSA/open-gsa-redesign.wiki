@@ -176,3 +176,19 @@ We will know we are right when
 * API owners report satisfaction with these capabilities
 
 
+---
+###Opportunity brief #10 - Webhooks tbd
+
+We believe that
+
+* recording the amount of usage for GSA APIs
+* providing monitoring and reporting capabilities for APIs
+
+Will result in increased understanding of GSA API usage and load
+
+We will know we are right when
+
+* GSA APIs are implemented with monitoring and reporting
+* API owners report satisfaction with these capabilities
+
+
