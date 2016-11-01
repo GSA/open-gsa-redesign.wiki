@@ -103,13 +103,13 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #6
+###Opportunity brief #6 - Standardize API documentation in industry-standard format
 
 We believe that
 
 * standardizing the documentation provided for GSA APIs
 * using industry-standard API definition (e.g. Swagger, API Blueprint, RAML)
-* providing an automated method of demonstrating API calls
+* providing an interactive method of demonstrating API calls and results
 
 Will result in increased engagement with GSA APIs and allow GSA APIs to be discovered an aggregated in online API directories and hubs.
 
@@ -124,7 +124,7 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #7
+###Opportunity brief #7 - Create REST APIs from static data sets
 
 We believe that
 
@@ -140,7 +140,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #8
+###Opportunity brief #8 - Create or demonstrate automated tool for creating API from static data set
 
 We believe that
 
@@ -159,7 +159,7 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #9
+###Opportunity brief #9 - Demonstrate Analytics for GSA APIs
 
 We believe that
 
