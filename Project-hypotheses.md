@@ -19,7 +19,7 @@ What signals will indicate that the capability we have built is effective? What 
 
 ###Opportunity brief #1 - Landing page (homepage)
 
-**We believe \<this capability\>**
+We believe \<this capability\>
 
 What functionality we will develop to test our hypothesis? By defining a ‘test’ capability of the product or service that we are attempting to build, we identify the functionality and hypothesis we want to test.
 
@@ -30,13 +30,13 @@ We believe that
 * making the site user friendly
 * ensuring the site meets the U.S. Web Design Standard
 
-**Will result in \<this outcome\>**
+Will result in \<this outcome\>
 
 Will result in other agencies using the open.gsa.gov site as a model.
 
 What is the expected outcome of our experiment? What is the specific result we expect to achieve by building the ‘test’ capability?
 
-**We will know we have succeeded when \<we see a measurable signal\>**
+We will know we have succeeded when \<we see a measurable signal\>
 
 What signals will indicate that the capability we have built is effective? What key metrics (qualitative or quantitative) we will measure to provide evidence that our experiment has succeeded and give us enough confidence to move to the next stage.
 
@@ -131,3 +131,41 @@ We will know we are right when
 
 * analytics of the new APIs shows a greater number of page views of documentation
 * feedback increases through issues and comments
+
+
+---
+
+###Opportunity brief #8
+
+We believe that
+
+* providing tools to automate the process of creating APIs from static data sets
+* those APIs should follow best practices for design and documentation
+
+Will result in an increased number of GSA APIs being published that follow best practices.
+
+We will know we are right when
+
+* GSA static data sets are published as APIs
+* the APIs follow best practices for design and documentation
+
+Reference:
+https://www.govfresh.com/2014/01/next-us-government-api-strategy/
+
+---
+
+###Opportunity brief #9
+
+We believe that
+
+* recording the amount of usage for GSA APIs
+* providing monitoring and reporting capabilities for APIs
+
+Will result in increased understanding of GSA API usage and load
+
+We will know we are right when
+
+* GSA APIs are implemented with monitoring and reporting
+* API owners report satisfaction with these capabilities
+
+
