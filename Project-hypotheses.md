@@ -108,14 +108,19 @@ We will know we are right when
 We believe that
 
 * standardizing the documentation provided for GSA APIs
-* using an automated method of demonstrating API calls
+* using industry-standard API definition (e.g. Swagger, API Blueprint, RAML)
+* providing an automated method of demonstrating API calls
 
-Will result in increased engagement with GSA APIs.
+Will result in increased engagement with GSA APIs and allow GSA APIs to be discovered an aggregated in online API directories and hubs.
 
 We will know we are right when
 
 * analytics shows a greater number of page views of documentation
 * feedback increases through issues and comments
+* GSA APIs are included in more API directories and hubs.
+
+Reference:
+https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
