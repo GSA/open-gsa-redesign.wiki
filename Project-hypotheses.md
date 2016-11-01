@@ -103,3 +103,18 @@ We will know we are right when
 
 * analytics shows a greater number of page views of documentation
 * feedback increases through issues and comments
+
+---
+
+###Opportunity brief #7
+
+We believe that
+
+* making REST APIs from static GSA data sets 
+
+Will result in increased engagement with GSA APIs.
+
+We will know we are right when
+
+* analytics of the new APIs shows a greater number of page views of documentation
+* feedback increases through issues and comments
