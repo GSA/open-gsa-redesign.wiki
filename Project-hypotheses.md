@@ -83,22 +83,21 @@ https://developer.github.com/changes/
 
 ###Opportunity brief #4 - Subpage for Code
 
-**We believe that**
+**We believe that...**
 * there should be a landing page for open source code
 * it should eloquently lay out GSA's Open Source Software (OSS) policy (including link to OSS repo and pdf), links and narrative around GSA's open source repositories, some narrative around OSS guides for going open source, and where to find more assistance to get to OSS
 * there should be DAP scripts installed to allow for tracking transactions with links and documents to measure interest over time
 
-**Will result in**
+**Will result in...**
 * increased understanding of GSA OSS and increased use of code through GitHub public repos
 * in other agencies using our OSS page as a model for display and content
 
-**We will know we are right when**
+**We will know we are right when...**
 * the number of clicks on our repo link or pdf file
 * the number of clicks through to our GitHub repos
 * increased inquiries of code that site participants would like to see
 
-Reference
-* https://github.com/GSA/GSAOpenSourcePolicy
+**Reference**: https://github.com/GSA/GSAOpenSourcePolicy
 
 ---
 
