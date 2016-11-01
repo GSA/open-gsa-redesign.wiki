@@ -66,11 +66,13 @@ We will know we are right when
 
 We believe that
 
-* introducing a blog section to the site
+* creating an API subpage
 
 Will result in increased engagement with the site.
 
 We will know we are right when
+
+* Analytics demonstrates this is a popular page
 
 ---
 
