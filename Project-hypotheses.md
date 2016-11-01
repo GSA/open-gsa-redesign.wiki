@@ -17,21 +17,27 @@ What signals will indicate that the capability we have built is effective? What 
 
 ---
 
-###Opportunity brief #1 - Landing page (homepage) - **Joe**
+###Opportunity brief #1 - Landing page (homepage)
 
 **We believe that...**
-* xxx
-* xxx
+* there should be a landing page that nicely and professionally lays out data, apis, code, etc.
+* gives consideration should be given to graphics and layout, some text here and there but pretty intuitive
+* has a hero image, possibly one from a Hackathon, maybe even the GSA DS team
+* has personas - curious, developer, data consumer - with appropriate outlets to content
+* adheres to style guide, largely to USWDS
+* is consistent with previous GSA DS sites
+* incorporates DAP scripts, search, feedback form, and signup for listserv
 
 **Will result in...**
-* xxx
-* xxx
+* improved use of the site by the personas and others
+* being the model for government and industry open data engagement sites
+
 
 **We will know we are right when...**
-* xxx
-* xxx
+* all items listed above come to fruition,
+* as seen through improved metrics and site feedback
 
-Reference: https://anylink(s)here
+Reference: http://open.gsa.gov/; http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/gsa/open-gsa-redesign/; http://open.nasa.gov; http://open.epa.gov
 
 ---
 
@@ -53,7 +59,7 @@ Reference: https://anylink(s)here
 
 ---
 
-###Opportunity brief #3 - API developer blog - **Ryan**
+###Opportunity brief #3 - API developer blog - **Ryan, think we want a blog for the whole site**
 
 **We believe that...**
 * creating an API developer blog with an RSS feed
@@ -169,4 +175,17 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 * GSA APIs are implemented with monitoring and reporting
 * API owners report satisfaction with these capabilities
 
+---
 
+###Opportunity brief #11 - Listserv site integration
+
+**We believe that..**
+* the site should have an opportunity for participants to opt into a listserv
+* the site listserv should be Google Groups
+
+**Will result in...**
+* increased communication with site users on a regular basis
+
+**We will know we are right when...**
+* a Google Group is created (this could be in test for the Hackathon, just to show us how it works)
+* an individual signs up, GSA DS is notified, and a message is sent through listserv that all receive
