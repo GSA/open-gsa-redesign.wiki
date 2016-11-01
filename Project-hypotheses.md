@@ -17,7 +17,7 @@ What signals will indicate that the capability we have built is effective? What 
 
 ---
 
-###Opportunity brief #1
+###Opportunity brief #1 - Landing page (homepage)
 
 We believe that
 
@@ -35,7 +35,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #2
+###Opportunity brief #2 - Subpage for Open Data
 
 We believe that
 
@@ -49,7 +49,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #3
+###Opportunity brief #3 - Subpage for APIs
 
 We believe that
 
@@ -61,7 +61,7 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #4
+###Opportunity brief #4 - Subpage for Code
 
 We believe that
 
