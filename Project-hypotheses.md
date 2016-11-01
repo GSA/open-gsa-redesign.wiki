@@ -62,17 +62,22 @@ We will know we are right when
 
 ---
 
-###Opportunity brief #3 - Subpage for APIs
+###Opportunity brief #3 - API developer blog
 
 We believe that
 
-* creating an API subpage
+* creating an API developer blog with an RSS feed
 
-Will result in increased engagement with the site.
+Will result in improved communication with users of GSA APIs
 
-We will know we are right when
+We will know we are right when: 
 
-* Analytics demonstrates this is a popular page
+* users of GSA APIs cheer every time they see us, and offer to buy us pop (or soda)
+
+Reference:
+https://github.com/18F/api-standards
+https://developer.github.com/changes/
+
 
 ---
 
