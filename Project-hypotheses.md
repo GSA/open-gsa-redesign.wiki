@@ -21,7 +21,7 @@ What signals will indicate that the capability we have built is effective? What 
 
 **We believe that...**
 * there should be a landing page that nicely and professionally lays out data, apis, code, etc.
-* gives consideration should be given to graphics and layout, some text here and there but pretty intuitive
+* should be thought given to graphics and layout, some text here and there but pretty intuitive
 * has a hero image, possibly one from a Hackathon, maybe even the GSA DS team
 * has personas - curious, developer, data consumer - with appropriate outlets to content
 * adheres to style guide, largely to USWDS
