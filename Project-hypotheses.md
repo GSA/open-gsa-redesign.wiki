@@ -93,46 +93,29 @@ Reference: https://github.com/GSA/GSAOpenSourcePolicy
 
 ---
 
-###Opportunity brief #5 - Standardize API documentation in industry-standard format
-
-**We believe that..**
-* standardizing the documentation provided for GSA APIs
-* using industry-standard API definition (e.g. Swagger, API Blueprint, RAML)
-* providing an interactive method of demonstrating API calls and results
-
-**Will result in...**
-* increased engagement with GSA APIs and allow GSA APIs to be discovered an aggregated in online API directories and hubs.
-
-**We will know we are right when...**
-* analytics shows a greater number of page views of documentation
-* feedback increases through issues and comments
-* GSA APIs are included in more API directories and hubs.
-
-Reference:
-https://www.govfresh.com/2014/01/next-us-government-api-strategy/
-
----
-
-###Opportunity brief #6 - Create REST APIs from static data sets
+###Opportunity brief #5 - Subpage for APIs
 
 **We believe that...**
-* making REST APIs from static GSA data sets 
-* providing tools to automate this process, following best practices
+* there should be a landing page for GSA APIs
+* it should display a complete listing of APIs published by GSA, as referenced on data.gov
+* it should enhance the ability of the general public or government agencies to use GSA's APIs
+* it should provide references to other government standards regarding APIs
 
-**Will result in increased...**
-* engagement with GSA APIs.
+**Will result in...**
+* increased understanding of GSA APIs and increased use
+* in other agencies using our API page as a model for their efforts
 
-**We will know we are right when..**
-* analytics of the new APIs shows a greater number of page views of documentation
-* feedback increases through issues and comments
-* analytics show increased usage
+**We will know we are right when...**
+* the number of clicks on our API documentation pages increases
+* the number of clicks through to our GitHub repos increases
+* the number of views on our data.gov API pages increases
 
 Reference:
 https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #7 - Listserv site integration
+###Opportunity brief #6 - Listserv site integration
 
 **We believe that..**
 * the site should have an opportunity for participants to opt into a listserv
