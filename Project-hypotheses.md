@@ -113,10 +113,11 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #7 - Create REST APIs from static data sets
+###Opportunity brief #6 - Create REST APIs from static data sets
 
 **We believe that...**
 * making REST APIs from static GSA data sets 
+* providing tools to automate this process, following best practices
 
 **Will result in increased...**
 * engagement with GSA APIs.
@@ -124,42 +125,14 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 **We will know we are right when..**
 * analytics of the new APIs shows a greater number of page views of documentation
 * feedback increases through issues and comments
-
----
-
-###Opportunity brief #8 - Create or demonstrate automated tool for creating API from static data set
-
-**We believe that..**
-* providing tools to automate the process of creating APIs from static data sets
-* those APIs should follow best practices for design and documentation
-
-**Will result in...*
-* an increased number of GSA APIs being published that follow best practices.
-
-**We will know we are right when...**
-* GSA static data sets are published as APIs
-* the APIs follow best practices for design and documentation
+* analytics show increased usage
 
 Reference:
 https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
-###Opportunity brief #9 - Webhooks tbd
 
-**We believe that...**
-* recording the amount of usage for GSA APIs
-* providing monitoring and reporting capabilities for APIs
-
-**Will result in...**
-* increased understanding of GSA API usage and load
-
-**We will know we are right when...**
-* GSA APIs are implemented with monitoring and reporting
-* API owners report satisfaction with these capabilities
-
----
-
-###Opportunity brief #10 - Listserv site integration
+###Opportunity brief #7 - Listserv site integration
 
 **We believe that..**
 * the site should have an opportunity for participants to opt into a listserv
