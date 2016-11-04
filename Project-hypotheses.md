@@ -37,7 +37,7 @@ What signals will indicate that the capability we have built is effective? What 
 * all items listed above come to fruition,
 * as seen through improved metrics and site feedback
 
-Reference: http://open.gsa.gov/; http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/gsa/open-gsa-redesign/; http://open.nasa.gov; http://open.epa.gov
+Reference: http://open.gsa.gov/; http://federalist.18f.gov.s3-website-us-east-1.amazonaws.com/site/gsa/open-gsa-redesign/; http://open.nasa.gov; https://www.epa.gov/open
 
 ---
 
