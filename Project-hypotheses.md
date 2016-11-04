@@ -41,21 +41,19 @@ Reference: http://open.gsa.gov/; http://federalist.18f.gov.s3-website-us-east-1.
 
 ---
 
-###Opportunity brief #2 - Subpage for Open Data - **Sara**
+###Opportunity brief #2 - Subpage for Open Data 
 
 **We believe that...**
-* xxx
-* xxx
+* creating an open data landing page at /data that highlights popular GSA data sets and app/software built from GSA data sets 
+*and provides basic introductory paragraph about open data
 
 **Will result in...**
-* xxx
-* xxx
+* increased engagement with GSA open data assets
 
 **We will know we are right when...**
-* xxx
-* xxx
+* visitor click throughs to open data sets increase
 
-Reference: https://anylink(s)here
+Reference: http://open.gsa.gov/data/
 
 ---
 
