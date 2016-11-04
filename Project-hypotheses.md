@@ -59,16 +59,16 @@ Reference: https://anylink(s)here
 
 ---
 
-###Opportunity brief #3 - API developer blog - **Ryan, think we want a blog for the whole site**
+###Opportunity brief #3 - Blog
 
 **We believe that...**
-* creating an API developer blog with an RSS feed
+* creating a blog with an RSS feed
 
 **Will result in...**
-* improved communication with users of GSA APIs
+* improved communication with users of GSA open technology
 
 **We will know we are right when...**
-* users of GSA APIs cheer every time they see us, and offer to buy us pop (or soda)
+* visitors are actively engage with blog posts and subscribe to the rss feed
 
 References:
 https://github.com/18F/api-standards
@@ -81,7 +81,6 @@ https://developer.github.com/changes/
 **We believe that...**
 * there should be a landing page for open source code
 * it should eloquently lay out GSA's Open Source Software (OSS) policy (including link to OSS repo and pdf), links and narrative around GSA's open source repositories, some narrative around OSS guides for going open source, and where to find more assistance to get to OSS
-* there should be DAP scripts installed to allow for tracking transactions with links and documents to measure interest over time
 
 **Will result in...**
 * increased understanding of GSA OSS and increased use of code through GitHub public repos
@@ -147,22 +146,7 @@ Reference:
 https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
-
-###Opportunity brief #9 - Demonstrate Analytics for GSA APIs
-
-**We believe that..**
-* recording the amount of usage for GSA APIs
-* providing monitoring and reporting capabilities for APIs
-
-**Will result in...**
-* increased understanding of GSA API usage and load
-
-**We will know we are right when...**
-* GSA APIs are implemented with monitoring and reporting
-* API owners report satisfaction with these capabilities
-
----
-###Opportunity brief #10 - Webhooks tbd
+###Opportunity brief #9 - Webhooks tbd
 
 **We believe that...**
 * recording the amount of usage for GSA APIs
@@ -177,7 +161,7 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #11 - Listserv site integration
+###Opportunity brief #10 - Listserv site integration
 
 **We believe that..**
 * the site should have an opportunity for participants to opt into a listserv
