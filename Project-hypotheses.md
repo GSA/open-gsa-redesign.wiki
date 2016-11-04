@@ -144,3 +144,19 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 **We will know we are right when...**
 * a Google Group is created (this could be in test for the Hackathon, just to show us how it works)
 * an individual signs up, GSA DS is notified, and a message is sent through listserv that all receive
+
+---
+
+###Opportunity brief #8 - Personas - Sara
+
+**We believe that..**
+* xxx
+* xxx
+
+**Will result in...**
+* xxx
+* xxx
+
+**We will know we are right when...**
+* xxx
+* xxx
