@@ -143,3 +143,19 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 **We will know we are right when...**
 * xxx
 * xxx
+
+---
+
+###Opportunity brief #9 - Search
+
+**We believe that...**
+
+* A site search box available on all pages
+
+**Will result in**
+
+* Better user experience by allowing the user to find the content they need without clicking through navigation menus
+
+**We will know we have succeeded when**
+
+* Analytics indicate that users are using the search capability, and clicking on search results to get to pages
