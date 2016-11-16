@@ -118,16 +118,14 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 ###Opportunity brief #6 - Personas - Sara
 
 **We believe that..**
-* xxx
-* xxx
+* having customized pages based on visitor needs (persona)
 
 **Will result in...**
-* xxx
-* xxx
+* Increased engagement with site subpages and specific interest topics
 
 **We will know we are right when...**
-* xxx
-* xxx
+* Visitors click on specific persona pages based on their interests
+* Visitor click indicate a path to specific topics of interest
 
 ---
 
