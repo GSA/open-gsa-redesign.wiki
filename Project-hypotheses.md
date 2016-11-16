@@ -115,7 +115,7 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #8 - Personas - Sara
+###Opportunity brief #6 - Personas - Sara
 
 **We believe that..**
 * xxx
@@ -131,7 +131,7 @@ https://www.govfresh.com/2014/01/next-us-government-api-strategy/
 
 ---
 
-###Opportunity brief #9 - Search
+###Opportunity brief #7 - Search
 
 **We believe that...**
 
