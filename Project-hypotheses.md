@@ -100,6 +100,7 @@ Reference: https://github.com/GSA/GSAOpenSourcePolicy
 * it should display a complete listing of APIs published by GSA, as referenced on data.gov
 * it should enhance the ability of the general public or government agencies to use GSA's APIs
 * it should provide references to other government standards regarding APIs
+* it should implement ideas and best practices found on other government API pages and developer hubs
 
 **Will result in...**
 * increased understanding of GSA APIs and increased use
