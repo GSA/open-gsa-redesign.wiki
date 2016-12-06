@@ -16,8 +16,4 @@
 * [#GSAhackathon](https://twitter.com/search?q=%23gsahackathon&src=typd): Our hashtag for the day
 * [Food](https://www.archives.gov/files/preservation/conferences/hotels-restaurants.pdf): Here are some nearby places
 * [Code of Conduct](https://github.com/18F/code-of-conduct/blob/master/code-of-conduct.md): Please review the event code of conduct
-
-##Questions?
-* Post here
-* Tweet @sarassassin
-* Email sara.cope@gsa.gov (slower)
+* [Questions?](https://github.com/GSA/open-gsa-redesign/wiki/Hackathon-Questions)
