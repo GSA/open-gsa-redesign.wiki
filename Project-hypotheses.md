@@ -82,7 +82,7 @@ https://developer.github.com/changes/
 
 **Will result in...**
 * increased understanding of GSA OSS and increased use of code through GitHub public repos
-* in other agencies using our OSS page as a model for display and content
+* other agencies using our OSS page as a model for display and content
 
 **We will know we are right when...**
 * the number of clicks on our repo link or pdf file
