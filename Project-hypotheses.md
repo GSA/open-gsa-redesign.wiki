@@ -97,7 +97,7 @@ Reference: https://github.com/GSA/GSAOpenSourcePolicy
 
 **We believe that...**
 * there should be a landing page for GSA APIs
-* it should display a complete listing of APIs published by GSA, as referenced on data.gov
+* it should display a complete listing of APIs published by GSA, as referenced on data.gov or other GSA sites
 * it should enhance the ability of the general public or government agencies to use GSA's APIs
 * it should provide references to other government standards regarding APIs
 * it should implement ideas and best practices found on other government API pages and developer hubs (Reference https://api.trade.gov/, http://cfpb.github.io/api/hmda/index.html)
