@@ -18,4 +18,4 @@ You can track our overall development and design progress by viewing open [issue
 
 ## Participating in open.gsa.gov development
 
-You can add a new [issue](https://github.com/GSA/open-gsa-redesign/issues) to bring a bug or suggestion to the attention of the development team. You can also email the CTO team lead at cto@gsa.gov to submit feedback.
+You can add a new [issue](https://github.com/GSA/open-gsa-redesign/issues) to bring a bug or suggestion to the attention of the development team. You can also email the CTO team at cto@gsa.gov to submit feedback.
