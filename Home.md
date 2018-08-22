@@ -14,12 +14,8 @@ This website team follows [user-centered development practices](https://en.wikip
 
 ## Current status
 
-Version 2 of the site is set to launch in FY17 Qtr1. Throughout 2016, we will be continuing to improve the architecture and content of the site in order to make it more maintainable, useful, and informative.
-
 You can track our overall development and design progress by viewing open [issues](https://github.com/GSA/open-gsa-redesign/issues). 
 
 ## Participating in open.gsa.gov development
 
-You can add a new [issue](https://github.com/GSA/open-gsa-redesign/issues) to bring a bug or suggestion to the attention of the development team. You can also email the team lead at sara.cope@gsa.gov to submit feedback.
-
-GSA is hosting a hackathon focused on the redesign of open.gsa.gov on Dec. 9th, 2016. We'd love it if you participated! [RSVP here.](http://open.gsa.gov/grace-hopper-hackathon/)
+You can add a new [issue](https://github.com/GSA/open-gsa-redesign/issues) to bring a bug or suggestion to the attention of the development team. You can also email the CTO team lead at cto@gsa.gov to submit feedback.
