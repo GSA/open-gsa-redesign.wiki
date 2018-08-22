@@ -1,4 +1,4 @@
-This wiki is home to planning and roadmap documents for the [open.gsa.gov](http://open.gsa.gov/) website redesign. This site will replace the current GSA Open Technology site which is available for review in [this repo] (https://github.com/GSA/open.gsa.gov).
+This wiki is home to planning and roadmap documents for the [open.gsa.gov](http://open.gsa.gov/) website redesign. This site will replace the current GSA Open Technology site which is available for review in [this repo](https://github.com/GSA/open.gsa.gov).
 
 ## Principles
 
