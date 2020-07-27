@@ -7,7 +7,7 @@ If you have commit access to the repository:
 1. Create a feature branch
 2. Make your changes in your feature branch
 3. Commit and push your changes to your feature branch
-4. Preview your changes on Federalist at https://federalist.18f.gov/preview/gsa/open-gsa-redesign/YOUR_FEATURE_BRANCH/ (where `YOUR_FEATURE_BRANCH` is the name of your branch)
+4. Preview your changes on Federalist at `https://federalist-ecc58765-2903-48b3-920c-5d93318ad084.app.cloud.gov/preview/gsa/open-gsa-redesign/YOUR_FEATURE_BRANCH/` (where `YOUR_FEATURE_BRANCH` is the name of your branch)
 5. When all looks correct, open a pull request to the `master` branch
 
 If you don't have commit access to the repository:
